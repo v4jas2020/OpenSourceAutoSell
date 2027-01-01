@@ -1,0 +1,2 @@
+# Discord — planned integration
+No bot or slash commands are implemented yet. Prepare a Discord application in https://discord.com/developers/applications, create its bot, and record application, guild and authorized owner IDs. Store its token securely outside Git; never paste it into chat. Invite with only necessary permissions and application commands scope; avoid Administrator. Command registration and connectivity testing will be documented when implemented.
