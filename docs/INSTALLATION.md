@@ -1,0 +1,3 @@
+# Foundation installation
+
+Install Docker Engine with Compose and Node.js 22 or later. Clone the private repository and switch to the foundation branch. Copy `.env.example` to `.env`, replace the placeholder password with a strong URL-safe password, and set DATABASE_URL to `postgresql://autosell:PASSWORD@db:5432/autosell` for Compose. Run `docker compose up --build` to check database connectivity. The app exits after the check by design. For local unit tests run `npm install`, `npm run lint`, `npm run typecheck`, `npm test` and `npm run build`. No Minecraft, Discord or blockchain credentials are required yet.

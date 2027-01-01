@@ -1,5 +1,8 @@
 # AutoSell
 
-Private Minecraft currency exchange project. Phase 1 establishes the TypeScript and PostgreSQL foundation. No live trading or payouts are implemented or enabled.
+Private multi-chain Minecraft exchange. Phase 1 is a development foundation only; no live payouts.
 
-See `docs/ARCHITECTURE.md` for design and `docs/INSTALLATION.md` for development setup.
+- [Installation](docs/INSTALLATION.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Configuration](docs/CONFIGURATION.md)
+- [Security](docs/SECURITY.md)
