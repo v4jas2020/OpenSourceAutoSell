@@ -1,0 +1,3 @@
+# Minecraft — planned integration
+Not implemented in Phase 1. No authentication command exists yet.
+The operator needs a licensed Java account, permission to automate the target server, its address and protocol version, and examples of genuine balance and payment responses. Planned authentication uses Microsoft device-code login through Prismarine Auth, with a restricted persistent cache outside Git. Never store Microsoft passwords in configuration. Reauthentication will require the operator to complete a new device-code flow. Verification must distinguish server messages from player chat and fail closed on ambiguous payments.
