@@ -13,7 +13,9 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src tests",
-    "db:migrate": "tsx src/database/migrate.ts"
+    "db:migrate": "tsx src/database/migrate.ts",
+    "setup": "tsx src/config/setup-cli.ts",
+    "doctor": "tsx src/monitoring/doctor.ts"
   },
   "dependencies": {
     "pg": "^8.13.0",
