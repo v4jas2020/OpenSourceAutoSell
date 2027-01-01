@@ -1,0 +1,2 @@
+# Litecoin — planned integration
+No Litecoin service or RPC adapter is implemented yet. Initial testing will use regtest, isolated from real funds. The operator will need Litecoin Core, a dedicated test wallet, private RPC connectivity, and a secure wallet backup. RPC must never be exposed publicly. Installation commands, wallet creation and funding procedures will be added after the supported Core version and container image are selected. No live funds are required for Phase 1.
