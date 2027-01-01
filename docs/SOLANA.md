@@ -1,0 +1,2 @@
+# Solana — planned integration
+No Solana RPC client or wallet implementation exists yet. Initial testing will use devnet with a dedicated test wallet. SOL is the native fee asset; USDT and USDC are planned SPL assets. Devnet test mints must be explicitly configured and must not be confused with mainnet tokens. Verify network and mint identity before enabling an asset. Never commit signing keys. RPC and wallet setup instructions will follow adapter implementation.
