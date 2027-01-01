@@ -8,3 +8,6 @@ auth-cache/
 wallets/
 *.pem
 *.key
+
+backups/
+*.dump
