@@ -10,5 +10,6 @@ WORKDIR /app
 COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/dist ./dist
 COPY package.json ./
+COPY migrations ./migrations
 USER node
 CMD ["node","dist/index.js"]
